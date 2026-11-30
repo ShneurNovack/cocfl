@@ -7,7 +7,7 @@
           "center": "fau",
           "slug": "chabad-student-center-boca",
           "courses": 39,
-          "currentCourses": 2
+          "currentCourses": 3
         },
         {
           "center": "fgcu",
@@ -67,7 +67,7 @@
           "center": "usf",
           "slug": "chabad-at-the-university-of-south-florida",
           "courses": 49,
-          "currentCourses": 0
+          "currentCourses": 1
         },
         {
           "center": "ut",
@@ -160,5 +160,5 @@
       ]
     }
   },
-  "updatedAt": "2026-11-29T17:55:52.142Z"
+  "updatedAt": "2026-11-30T22:40:20.590Z"
 }
