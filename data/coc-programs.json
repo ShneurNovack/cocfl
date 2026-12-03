@@ -37,7 +37,7 @@
           "center": "ucf",
           "slug": "ucf",
           "courses": 85,
-          "currentCourses": 3
+          "currentCourses": 2
         },
         {
           "center": "uf",
@@ -160,5 +160,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-02T07:00:02.861Z"
+  "updatedAt": "2026-12-03T11:41:38.249Z"
 }
