@@ -31,13 +31,13 @@
           "center": "nsu",
           "slug": "chabad-at-nsu",
           "courses": 31,
-          "currentCourses": 1
+          "currentCourses": 0
         },
         {
           "center": "ucf",
           "slug": "ucf",
           "courses": 85,
-          "currentCourses": 2
+          "currentCourses": 1
         },
         {
           "center": "uf",
@@ -67,7 +67,7 @@
           "center": "usf",
           "slug": "chabad-at-the-university-of-south-florida",
           "courses": 49,
-          "currentCourses": 1
+          "currentCourses": 0
         },
         {
           "center": "ut",
@@ -160,5 +160,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-03T11:41:38.249Z"
+  "updatedAt": "2026-12-04T18:04:14.056Z"
 }
