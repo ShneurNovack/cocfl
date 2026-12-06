@@ -7,7 +7,7 @@
           "center": "fau",
           "slug": "chabad-student-center-boca",
           "courses": 39,
-          "currentCourses": 3
+          "currentCourses": 2
         },
         {
           "center": "fgcu",
@@ -72,8 +72,8 @@
         {
           "center": "ut",
           "slug": "chabad-at-university-of-tampa",
-          "courses": 4,
-          "currentCourses": 0
+          "courses": 5,
+          "currentCourses": 1
         }
       ]
     },
@@ -160,5 +160,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-04T18:04:14.056Z"
+  "updatedAt": "2026-12-06T17:57:19.097Z"
 }
