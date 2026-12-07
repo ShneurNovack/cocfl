@@ -43,7 +43,7 @@
           "center": "uf",
           "slug": "chabaduf",
           "courses": 77,
-          "currentCourses": 1
+          "currentCourses": 0
         },
         {
           "center": "um",
@@ -160,5 +160,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-06T17:57:19.097Z"
+  "updatedAt": "2026-12-07T22:57:36.422Z"
 }
