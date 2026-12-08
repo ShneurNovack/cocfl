@@ -7,7 +7,7 @@
           "center": "fau",
           "slug": "chabad-student-center-boca",
           "courses": 39,
-          "currentCourses": 2
+          "currentCourses": 1
         },
         {
           "center": "fgcu",
@@ -37,7 +37,7 @@
           "center": "ucf",
           "slug": "ucf",
           "courses": 85,
-          "currentCourses": 1
+          "currentCourses": 0
         },
         {
           "center": "uf",
@@ -160,5 +160,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-07T22:57:36.422Z"
+  "updatedAt": "2026-12-08T21:25:26.168Z"
 }
