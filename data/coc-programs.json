@@ -73,7 +73,7 @@
           "center": "ut",
           "slug": "chabad-at-university-of-tampa",
           "courses": 5,
-          "currentCourses": 1
+          "currentCourses": 0
         }
       ]
     },
@@ -160,5 +160,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-08T21:25:26.168Z"
+  "updatedAt": "2026-12-16T04:22:50.745Z"
 }
