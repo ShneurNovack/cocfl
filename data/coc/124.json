@@ -1,8 +1,8 @@
 {
   "houseId": 124,
   "center": "ucf",
-  "hash": "c06c9a9e0c5ae62c",
-  "updatedAt": "2026-09-29T23:45:15.257Z",
+  "hash": "0d759d403c992d7f",
+  "updatedAt": "2026-12-23T16:42:00.709Z",
   "source": "https://api.chabadoncampus.org/api/1.0/ChabadHouses/Public/124",
   "data": {
     "houseId": 124,
@@ -31,7 +31,7 @@
       {
         "title": "Rabbi",
         "name": "Chaim Boruch Lipskier",
-        "role": null,
+        "role": "Co-Director",
         "photo": "https://cocistorage.blob.core.windows.net/prod/profile/aYtYHQhXmI4ew4DVMLWECF.jpg",
         "primary": false,
         "photoLocal": {
